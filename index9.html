@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style4.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+  <!--NAVBAR-->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index3.html">
+        <img src="icon.png" alt="logo" width="40" class="me-2" />
+        <strong>SMK Marhas</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#tentang">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#program">Program</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+        </ul>
+        <a href="index2.html" class="btn btn-warning ms-lg-3 px-4">Daftar</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SECTION PREVIEW -->
+  <div class="container py-4" id="mainPage" data-aos="fade-down">
+    <h1 class="main-title mb-4">Galeri Desain UI/UX</h1>
+
+    <div class="d-flex justify-content-between align-items-center flex-wrap">
+      <div class="d-flex gap-5">
+        <button class="custom-tab active" onclick="showTab('description', this)">
+          Description
+        </button>
+
+        <button class="custom-tab" onclick="showTab('preview', this)">
+          Preview
+        </button>
+
+        <button class="custom-tab" onclick="showTab('comments', this)">
+          Comments
+        </button>
+      </div>
+
+      <div class="d-flex align-items-center gap-4">
+        <button class="share-btn" onclick="shareWebsite()">
+          <i class="bi bi-share"></i>
+        </button>
+
+        <div class="rating">
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+          <i class="bi bi-star"></i>
+          <i class="bi bi-star"></i>
+          <i class="bi bi-star"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4">
+      <!-- KIRI -->
+      <div class="col-lg-8">
+        <!-- DESCRIPTION -->
+        <div class="content-section active" id="description">
+          <img src="foto11.jpeg" class="preview-img" data-aos="fade-down" data-aos-delay="100" />
+
+          <div class="mt-4 fs-2" data-aos="fade-right">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non
+            risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing
+            nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas
+            ligula massa, varius a, semper congue, euismod non, mi. Proin
+            porttitor, orci nec nonummy molestie, enim est eleifend mi, non
+            fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa,
+            scelerisque vitae, consequat in, pretium a, enim. Pellentesque
+            congue. Ut in risus volutpat libero pharetra tempor. Cras
+            vestibulum bibendum augue. Praesent egestas leo in pede. Praesent
+            blandit odio eu enim.
+          </div>
+        </div>
+
+        <!-- PREVIEW -->
+        <div class="content-section" id="preview">
+
+        </div>
+
+        <!-- COMMENTS -->
+        <div class="content-section" id="comments">
+          <div class="comment-box mb-4">
+            <h5 class="mb-3">Tambahkan Komentar</h5>
+
+            <input type="text" class="form-control mb-3" id="nameInput" placeholder="Nama" />
+
+            <textarea class="form-control mb-3" rows="4" id="commentInput" placeholder="Tulis komentar"></textarea>
+
+            <button class="btn btn-primary" onclick="addComment()">
+              Kirim Komentar
+            </button>
+          </div>
+
+          <div id="commentList">
+            <div class="comment-box mb-3">
+              <div class="d-flex gap-3">
+                <img src="ijahimut5.jpeg" class="comment-profile" />
+
+                <div>
+                  <h6 class="mb-1">Aletta</h6>
+
+                  <p class="mb-0">
+                    Website nya keren dan tampilannya modern banget.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KANAN -->
+      <div class="col-lg-4">
+        <!-- PRODUCT -->
+        <div class="side-card mb-4" data-aos="fade-left">
+          <h2 class="fw-bold mb-3">Product</h2>
+
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry. Lorem Ipsum has been the industry standard dummy text
+            ever since the 1500s, when an unknown printer took a galley of
+            typeand scrambled it to make a type specimen book.
+          </p>
+
+          <div class="row mt-3">
+            <div class="col-5">
+              <button class="btn-demo">View Demo</button>
+            </div>
+
+            <div class="col-7">
+              <button class="btn-download">Download</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- USER -->
+        <div class="side-card mb-4" data-aos="fade-left">
+          <div class="d-flex gap-3 align-items-center">
+            <img src="random9.jpeg" class="profile-img" />
+
+            <div>
+              <h2 class="fw-bold">Cakra Ganendra</h2>
+
+              <h4 class="text-secondary">
+                Siswa SMK Marhas <br />
+                Angkatan 25
+              </h4>
+            </div>
+          </div>
+
+          <button class="portfolio-btn mt-3" onclick="openPortfolio()">
+            View Portofolio
+          </button>
+        </div>
+
+        <!-- INFO -->
+        <div class="side-card" data-aos="fade-left">
+          <h2 class="mb-3">Product Information</h2>
+
+          <div class="d-flex justify-content-between mb-2">
+            <h4>Last Update</h4>
+            <h4>-</h4>
+          </div>
+
+          <div class="d-flex justify-content-between mb-2">
+            <h4>Publised</h4>
+            <h4>04 Mei 2026</h4>
+          </div>
+
+          <div class="d-flex justify-content-between">
+            <h4>Tag</h4>
+
+            <h4 class="text-primary">Laravel</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container py-5 portfolio-page" id="portfolioPage">
+    <button class="btn btn-dark mb-4" onclick="backToMain()">
+      <i class="bi bi-arrow-left"></i>
+      Kembali
+    </button>
+
+    <h2 class="fw-bold mb-4">Portofolio User</h2>
+
+    <div class="row">
+      <div class="col-lg-4 mb-4">
+        <div class="card border-0 shadow-sm">
+          <img src="foto11.jpeg" class="card-img-top" />
+
+          <div class="card-body">
+            <h3>Dashboard Monitoring</h3>
+
+            <p>Project Laravel modern dashboard.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 mb-4">
+        <div class="card border-0 shadow-sm">
+          <img src="foto12.jpeg" class="card-img-top" />
+
+          <div class="card-body">
+            <h3>UI/UX Mobile App</h3>
+
+            <p>Design aplikasi mobile modern.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 mb-4">
+        <div class="card border-0 shadow-sm">
+          <img src="foto3.jpeg" class="card-img-top" />
+
+          <div class="card-body">
+            <h3>Sistem Informasi</h3>
+
+            <p>Sistem informasi berbasis Laravel.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer" id="kontak">
+    <div class="container">
+      <div class="row justify-content-center gy-5">
+        <!-- LOGO -->
+        <div class="col-lg-3">
+          <div class="d-flex align-items-start mb-4" style="gap: 1rem !important;">
+            <img src="icon.png" alt="" class="footer-logo">
+            <h1 class="footer-title">
+              SMK <br>
+              MARHAS
+            </h1>
+          </div>
+          <p class="footer-jurusan">
+            Teknik Pemesinan
+          </p>
+          <p class="footer-jurusan">
+            Pengembangan Perangkat
+            Lunak dan Gim
+          </p>
+        </div>
+        <div class="col-lg-4">
+          <h2 class="footer-heading">
+            Kontak
+          </h2>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="contact-text">
+              +62 2564 7875 0943
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="contact-text">
+              Jl. Terusan Kopo, Kec. Margahayu
+              Kabupaten Bandung, Jawa Barat
+              40226
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="contact-text">
+              Hello@example.com
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2">
+          <h2 class="footer-heading">
+            Navigasi
+          </h2>
+          <a href="index.html" class="nav-link-footer">Beranda</a>
+          <a href="index.html#program" class="nav-link-footer">Karya Siswa</a>
+          <a href="#kontak" class="nav-link-footer">Kontak</a>
+        </div>
+        <div class="col-lg-3">
+          <h2 class="footer-heading">
+            Ikuti Kami
+          </h2>
+          <div class="social-item">
+            <div class="social-icon">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="social-text">
+              <a class="nav-link" href="https://share.google/nK01pwl4Do9pKI13U">Instagram</a>
+            </div>
+          </div>
+          <div class="social-item">
+            <div class="social-icon">
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+            <div class="social-text">
+              <a class="nav-link" href="https://share.google/HTX61zP6y6QwtTzAF">Facebook</a>
+            </div>
+          </div>
+          <div class="social-item">
+            <div class="social-icon">
+              <i class="fa-brands fa-tiktok"></i>
+            </div>
+            <div class="social-text">
+              <a class="nav-link" href="https://share.google/s8LKiqpSc1kr0VuD3">Tiktok</a>
+            </div>
+          </div>
+        </div>
+        <!-- COPYRIGHT -->
+        <div class="col-12 text-center social-text">
+          <hr>
+          © 2026 SMK MARHAS.
+          <span class="text-primary">pplgmarhas.com</span>
+          | Designed by mingyugf o((>ω<))o </div>
+        </div>
+  </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+  </script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+<script>
+  function showTab(id, element) {
+    document.querySelectorAll(".content-section").forEach((section) => {
+      section.classList.remove("active");
+    });
+
+    document.getElementById(id).classList.add("active");
+
+    document.querySelectorAll(".custom-tab").forEach((btn) => {
+      btn.classList.remove("active");
+    });
+
+    element.classList.add("active");
+  }
+
+  function shareWebsite() {
+    if (navigator.share) {
+      navigator.share({
+        title: "Aplikasi Sistem Informasi Desa",
+        text: "Lihat website keren ini!",
+        url: window.location.href,
+      });
+    } else {
+      alert("Browser tidak mendukung fitur share");
+    }
+  }
+
+  function addComment() {
+    let name = document.getElementById("nameInput").value;
+    let comment = document.getElementById("commentInput").value;
+
+    if (name === "" || comment === "") {
+      alert("Isi nama dan komentar");
+      return;
+    }
+
+    let commentHTML = `
+        
+        <div class="comment-box mb-3">
+            <div class="d-flex gap-3">
+
+                <img src="random11.jpeg" class="comment-profile">
+
+                <div>
+                    <h6 class="mb-1">${name}</h6>
+
+                    <p class="mb-0">
+                        ${comment}
+                    </p>
+                </div>
+
+            </div>
+        </div>
+        `;
+
+    document.getElementById("commentList").innerHTML += commentHTML;
+
+    document.getElementById("nameInput").value = "";
+    document.getElementById("commentInput").value = "";
+  }
+
+  function openPortfolio() {
+    document.getElementById("mainPage").style.display = "none";
+    document.getElementById("portfolioPage").style.display = "block";
+  }
+
+  function backToMain() {
+    document.getElementById("mainPage").style.display = "block";
+    document.getElementById("portfolioPage").style.display = "none";
+  }
+</script>
+
+</html>
